@@ -3,14 +3,14 @@
   "title": "دلار هنگ کنگ",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-11-28 19:46:04",
+  "updated_at": "2026-11-28 19:51:06",
   "total_records": 1225,
   "latest": {
-    "timestamp": 1795882564,
+    "timestamp": 1795882866,
     "date": "2026-11-28",
-    "price": 38260,
-    "price_toman": 38260,
-    "price_irr": 382600
+    "price": 38280,
+    "price_toman": 38280,
+    "price_irr": 382800
   },
   "history": [
     {
@@ -8582,11 +8582,11 @@
       "price_irr": 375600
     },
     {
-      "timestamp": 1795882564,
+      "timestamp": 1795882866,
       "date": "2026-11-28",
-      "price": 38260,
-      "price_toman": 38260,
-      "price_irr": 382600
+      "price": 38280,
+      "price_toman": 38280,
+      "price_irr": 382800
     }
   ]
 }
