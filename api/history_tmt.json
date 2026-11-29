@@ -3,14 +3,14 @@
   "title": "منات ترکمنستان",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-11-29 18:21:20",
+  "updated_at": "2026-11-29 18:25:59",
   "total_records": 1226,
   "latest": {
-    "timestamp": 1795963880,
+    "timestamp": 1795964159,
     "date": "2026-11-29",
-    "price": 86620,
-    "price_toman": 86620,
-    "price_irr": 866200
+    "price": 86660,
+    "price_toman": 86660,
+    "price_irr": 866600
   },
   "history": [
     {
@@ -8589,11 +8589,11 @@
       "price_irr": 856800
     },
     {
-      "timestamp": 1795963880,
+      "timestamp": 1795964159,
       "date": "2026-11-29",
-      "price": 86620,
-      "price_toman": 86620,
-      "price_irr": 866200
+      "price": 86660,
+      "price_toman": 86660,
+      "price_irr": 866600
     }
   ]
 }
