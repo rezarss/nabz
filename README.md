@@ -10,7 +10,7 @@
 <br/>
 
 > [!NOTE]
-> 📅 **تاریخ:** ۸ آذر ۱۴۰۵ (2026-11-29) &nbsp;|&nbsp; ⏱ **ساعت آخرین بروزرسانی:** **۱۲:۰۶** (به وقت تهران)
+> 📅 **تاریخ:** ۸ آذر ۱۴۰۵ (2026-11-29) &nbsp;|&nbsp; ⏱ **ساعت آخرین بروزرسانی:** **۱۲:۱۱** (به وقت تهران)
 
 <br/>
 
@@ -37,17 +37,17 @@
 <tr>
 <td align="center">🇺🇸</td>
 <td><b>دلار آمریکا</b></td>
-<td align="left"><b>۳۰۳،۱۵۸ تومان</b></td>
+<td align="left"><b>۳۰۲،۹۰۱ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇪🇺</td>
 <td><b>یورو اروپا</b></td>
-<td align="left"><b>۳۳۱،۵۰۰ تومان</b></td>
+<td align="left"><b>۳۳۱،۳۰۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇦🇪</td>
 <td><b>درهم امارات</b></td>
-<td align="left"><b>۸۲،۵۵۰ تومان</b></td>
+<td align="left"><b>۸۲،۴۸۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇹🇷</td>
@@ -57,22 +57,22 @@
 <tr>
 <td align="center">🇬🇧</td>
 <td><b>پوند انگلیس</b></td>
-<td align="left"><b>۳۹۳،۱۰۰ تومان</b></td>
+<td align="left"><b>۳۹۲،۸۰۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇨🇦</td>
 <td><b>دلار کانادا</b></td>
-<td align="left"><b>۲۱۲،۸۰۰ تومان</b></td>
+<td align="left"><b>۲۱۲،۶۰۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇦🇺</td>
 <td><b>دلار استرالیا</b></td>
-<td align="left"><b>۲۰۱،۶۰۰ تومان</b></td>
+<td align="left"><b>۲۰۱،۴۰۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇨🇳</td>
 <td><b>یوان چین</b></td>
-<td align="left"><b>۴۵،۶۶۰ تومان</b></td>
+<td align="left"><b>۴۵،۶۲۰ تومان</b></td>
 </tr>
 
 <!-- بخش مسکوکات و طلا -->
@@ -117,7 +117,7 @@
 <tr>
 <td align="center">🌐</td>
 <td><b>انس جهانی طلا</b></td>
-<td align="left"><b>۳،۶۵۴.۱۰ دلار</b></td>
+<td align="left"><b>۳،۶۵۳.۶۵ دلار</b></td>
 </tr>
 
 <!-- کامودیتی -->
