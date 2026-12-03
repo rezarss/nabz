@@ -10,7 +10,7 @@
 <br/>
 
 > [!NOTE]
-> 📅 **تاریخ:** ۱۳ آذر ۱۴۰۵ (2026-12-04) &nbsp;|&nbsp; ⏱ **ساعت آخرین بروزرسانی:** **۰۲:۲۱** (به وقت تهران)
+> 📅 **تاریخ:** ۱۳ آذر ۱۴۰۵ (2026-12-04) &nbsp;|&nbsp; ⏱ **ساعت آخرین بروزرسانی:** **۰۲:۲۶** (به وقت تهران)
 
 <br/>
 
@@ -37,7 +37,7 @@
 <tr>
 <td align="center">🇺🇸</td>
 <td><b>دلار آمریکا</b></td>
-<td align="left"><b>۳۰۳،۸۱۹ تومان</b></td>
+<td align="left"><b>۳۰۳،۸۵۶ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇪🇺</td>
@@ -47,7 +47,7 @@
 <tr>
 <td align="center">🇦🇪</td>
 <td><b>درهم امارات</b></td>
-<td align="left"><b>۸۲،۷۴۰ تومان</b></td>
+<td align="left"><b>۸۲،۷۳۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇹🇷</td>
@@ -67,7 +67,7 @@
 <tr>
 <td align="center">🇦🇺</td>
 <td><b>دلار استرالیا</b></td>
-<td align="left"><b>۲۰۱،۳۰۰ تومان</b></td>
+<td align="left"><b>۲۰۱،۲۰۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇨🇳</td>
@@ -117,7 +117,7 @@
 <tr>
 <td align="center">🌐</td>
 <td><b>انس جهانی طلا</b></td>
-<td align="left"><b>۳،۷۳۳.۵۴ دلار</b></td>
+<td align="left"><b>۳،۷۳۳.۸۸ دلار</b></td>
 </tr>
 
 <!-- کامودیتی -->
