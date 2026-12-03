@@ -3,14 +3,14 @@
   "title": "افغانی افغانستان",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-03 21:46:21",
+  "updated_at": "2026-12-03 21:51:04",
   "total_records": 1230,
   "latest": {
-    "timestamp": 1796321781,
+    "timestamp": 1796322064,
     "date": "2026-12-03",
-    "price": 4595,
-    "price_toman": 4595,
-    "price_irr": 45950
+    "price": 4610,
+    "price_toman": 4610,
+    "price_irr": 46100
   },
   "history": [
     {
@@ -8617,11 +8617,11 @@
       "price_irr": 44950
     },
     {
-      "timestamp": 1796321781,
+      "timestamp": 1796322064,
       "date": "2026-12-03",
-      "price": 4595,
-      "price_toman": 4595,
-      "price_irr": 45950
+      "price": 4610,
+      "price_toman": 4610,
+      "price_irr": 46100
     }
   ]
 }
