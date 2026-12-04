@@ -10,7 +10,7 @@
 <br/>
 
 > [!NOTE]
-> 📅 **تاریخ:** ۱۳ آذر ۱۴۰۵ (2026-12-04) &nbsp;|&nbsp; ⏱ **ساعت آخرین بروزرسانی:** **۰۹:۳۱** (به وقت تهران)
+> 📅 **تاریخ:** ۱۳ آذر ۱۴۰۵ (2026-12-04) &nbsp;|&nbsp; ⏱ **ساعت آخرین بروزرسانی:** **۰۹:۳۶** (به وقت تهران)
 
 <br/>
 
@@ -62,17 +62,17 @@
 <tr>
 <td align="center">🇨🇦</td>
 <td><b>دلار کانادا</b></td>
-<td align="left"><b>۲۱۲،۹۰۰ تومان</b></td>
+<td align="left"><b>۲۱۳،۰۰۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇦🇺</td>
 <td><b>دلار استرالیا</b></td>
-<td align="left"><b>۲۰۰،۳۰۰ تومان</b></td>
+<td align="left"><b>۲۰۰،۲۰۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇨🇳</td>
 <td><b>یوان چین</b></td>
-<td align="left"><b>۴۵،۶۸۰ تومان</b></td>
+<td align="left"><b>۴۵،۶۶۰ تومان</b></td>
 </tr>
 
 <!-- بخش مسکوکات و طلا -->
@@ -107,7 +107,7 @@
 <tr>
 <td align="center">✨</td>
 <td><b>طلای ۱۸ عیار (هر گرم)</b></td>
-<td align="left"><b>۲۶،۴۶۲،۴۴۰ تومان</b></td>
+<td align="left"><b>۲۶،۴۶۷،۰۶۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">⚖️</td>
@@ -127,7 +127,7 @@
 <tr>
 <td align="center">⛽</td>
 <td><b>نفت خام برنت / اوپک</b></td>
-<td align="left"><b>۸۳.۸۰ دلار</b></td>
+<td align="left"><b>۸۳.۸۸ دلار</b></td>
 </tr>
 
 </tbody>
