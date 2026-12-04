@@ -3,11 +3,11 @@
   "title": "لیر ترکیه",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-04 23:56:01",
-  "total_records": 1231,
+  "updated_at": "2026-12-05 00:01:35",
+  "total_records": 1232,
   "latest": {
-    "timestamp": 1796415961,
-    "date": "2026-12-04",
+    "timestamp": 1796416295,
+    "date": "2026-12-05",
     "price": 6020,
     "price_toman": 6020,
     "price_irr": 60200
@@ -8626,6 +8626,13 @@
     {
       "timestamp": 1796415961,
       "date": "2026-12-04",
+      "price": 6020,
+      "price_toman": 6020,
+      "price_irr": 60200
+    },
+    {
+      "timestamp": 1796416295,
+      "date": "2026-12-05",
       "price": 6020,
       "price_toman": 6020,
       "price_irr": 60200
