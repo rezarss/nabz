@@ -3,14 +3,14 @@
   "title": "دینار بحرین",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-07 11:36:49",
+  "updated_at": "2026-12-07 11:41:31",
   "total_records": 1234,
   "latest": {
-    "timestamp": 1796630809,
+    "timestamp": 1796631091,
     "date": "2026-12-07",
-    "price": 792140,
-    "price_toman": 792140,
-    "price_irr": 7921400
+    "price": 791620,
+    "price_toman": 791620,
+    "price_irr": 7916200
   },
   "history": [
     {
@@ -8645,11 +8645,11 @@
       "price_irr": 7965800
     },
     {
-      "timestamp": 1796630809,
+      "timestamp": 1796631091,
       "date": "2026-12-07",
-      "price": 792140,
-      "price_toman": 792140,
-      "price_irr": 7921400
+      "price": 791620,
+      "price_toman": 791620,
+      "price_irr": 7916200
     }
   ]
 }
