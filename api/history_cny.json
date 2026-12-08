@@ -3,14 +3,14 @@
   "title": "یوان چین",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-08 09:11:18",
+  "updated_at": "2026-12-08 09:16:23",
   "total_records": 1235,
   "latest": {
-    "timestamp": 1796708478,
+    "timestamp": 1796708783,
     "date": "2026-12-08",
-    "price": 44780,
-    "price_toman": 44780,
-    "price_irr": 447800
+    "price": 44760,
+    "price_toman": 44760,
+    "price_irr": 447600
   },
   "history": [
     {
@@ -8652,11 +8652,11 @@
       "price_irr": 448200
     },
     {
-      "timestamp": 1796708478,
+      "timestamp": 1796708783,
       "date": "2026-12-08",
-      "price": 44780,
-      "price_toman": 44780,
-      "price_irr": 447800
+      "price": 44760,
+      "price_toman": 44760,
+      "price_irr": 447600
     }
   ]
 }
