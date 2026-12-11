@@ -3,14 +3,14 @@
   "title": "پوند انگلیس",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-11 08:46:45",
+  "updated_at": "2026-12-11 08:51:35",
   "total_records": 1238,
   "latest": {
-    "timestamp": 1796966205,
+    "timestamp": 1796966495,
     "date": "2026-12-11",
-    "price": 375600,
-    "price_toman": 375600,
-    "price_irr": 3756000
+    "price": 375500,
+    "price_toman": 375500,
+    "price_irr": 3755000
   },
   "history": [
     {
@@ -8673,11 +8673,11 @@
       "price_irr": 3756000
     },
     {
-      "timestamp": 1796966205,
+      "timestamp": 1796966495,
       "date": "2026-12-11",
-      "price": 375600,
-      "price_toman": 375600,
-      "price_irr": 3756000
+      "price": 375500,
+      "price_toman": 375500,
+      "price_irr": 3755000
     }
   ]
 }
