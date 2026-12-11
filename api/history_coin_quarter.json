@@ -3,14 +3,14 @@
   "title": "ربع سکه",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-11 15:36:56",
+  "updated_at": "2026-12-11 15:41:58",
   "total_records": 1231,
   "latest": {
-    "timestamp": 1796990816,
+    "timestamp": 1796991118,
     "date": "2026-12-11",
-    "price": 73800000,
-    "price_toman": 73800000,
-    "price_irr": 738000000
+    "price": 73600000,
+    "price_toman": 73600000,
+    "price_irr": 736000000
   },
   "history": [
     {
@@ -10952,11 +10952,11 @@
       "price_irr": 750000000
     },
     {
-      "timestamp": 1796990816,
+      "timestamp": 1796991118,
       "date": "2026-12-11",
-      "price": 73800000,
-      "price_toman": 73800000,
-      "price_irr": 738000000
+      "price": 73600000,
+      "price_toman": 73600000,
+      "price_irr": 736000000
     }
   ]
 }
