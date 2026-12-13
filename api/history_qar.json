@@ -3,14 +3,14 @@
   "title": "ریال قطر",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-14 01:37:20",
+  "updated_at": "2026-12-14 01:42:45",
   "total_records": 1241,
   "latest": {
-    "timestamp": 1797199640,
+    "timestamp": 1797199965,
     "date": "2026-12-14",
-    "price": 80180,
-    "price_toman": 80180,
-    "price_irr": 801800
+    "price": 80100,
+    "price_toman": 80100,
+    "price_irr": 801000
   },
   "history": [
     {
@@ -8694,11 +8694,11 @@
       "price_irr": 801800
     },
     {
-      "timestamp": 1797199640,
+      "timestamp": 1797199965,
       "date": "2026-12-14",
-      "price": 80180,
-      "price_toman": 80180,
-      "price_irr": 801800
+      "price": 80100,
+      "price_toman": 80100,
+      "price_irr": 801000
     }
   ]
 }
