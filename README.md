@@ -10,7 +10,7 @@
 <br/>
 
 > [!NOTE]
-> 📅 **تاریخ:** ۲۳ آذر ۱۴۰۵ (2026-12-14) &nbsp;|&nbsp; ⏱ **ساعت آخرین بروزرسانی:** **۲۲:۰۱** (به وقت تهران)
+> 📅 **تاریخ:** ۲۳ آذر ۱۴۰۵ (2026-12-14) &nbsp;|&nbsp; ⏱ **ساعت آخرین بروزرسانی:** **۲۲:۰۶** (به وقت تهران)
 
 <br/>
 
@@ -47,7 +47,7 @@
 <tr>
 <td align="center">🇦🇪</td>
 <td><b>درهم امارات</b></td>
-<td align="left"><b>۷۸،۰۱۰ تومان</b></td>
+<td align="left"><b>۷۸،۰۰۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🇹🇷</td>
@@ -107,12 +107,12 @@
 <tr>
 <td align="center">✨</td>
 <td><b>طلای ۱۸ عیار (هر گرم)</b></td>
-<td align="left"><b>۲۴،۵۸۵،۶۲۰ تومان</b></td>
+<td align="left"><b>۲۴،۵۰۴،۸۲۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">⚖️</td>
 <td><b>مثقال طلا (آبشده)</b></td>
-<td align="left"><b>۱۰۶،۵۰۰،۰۰۰ تومان</b></td>
+<td align="left"><b>۱۰۶،۱۵۰،۰۰۰ تومان</b></td>
 </tr>
 <tr>
 <td align="center">🌐</td>
@@ -127,7 +127,7 @@
 <tr>
 <td align="center">⛽</td>
 <td><b>نفت خام برنت / اوپک</b></td>
-<td align="left"><b>۷۷.۹۱ دلار</b></td>
+<td align="left"><b>۷۷.۹۲ دلار</b></td>
 </tr>
 
 </tbody>
