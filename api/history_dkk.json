@@ -3,14 +3,14 @@
   "title": "کرون دانمارک",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-14 12:12:27",
+  "updated_at": "2026-12-14 12:17:02",
   "total_records": 1241,
   "latest": {
-    "timestamp": 1797237747,
+    "timestamp": 1797238022,
     "date": "2026-12-14",
-    "price": 41640,
-    "price_toman": 41640,
-    "price_irr": 416400
+    "price": 41560,
+    "price_toman": 41560,
+    "price_irr": 415600
   },
   "history": [
     {
@@ -8694,11 +8694,11 @@
       "price_irr": 422400
     },
     {
-      "timestamp": 1797237747,
+      "timestamp": 1797238022,
       "date": "2026-12-14",
-      "price": 41640,
-      "price_toman": 41640,
-      "price_irr": 416400
+      "price": 41560,
+      "price_toman": 41560,
+      "price_irr": 415600
     }
   ]
 }
