@@ -3,14 +3,14 @@
   "title": "دلار نیوزیلند",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-15 16:13:01",
+  "updated_at": "2026-12-15 16:17:18",
   "total_records": 1242,
   "latest": {
-    "timestamp": 1797338581,
+    "timestamp": 1797338838,
     "date": "2026-12-15",
-    "price": 153440,
-    "price_toman": 153440,
-    "price_irr": 1534400
+    "price": 153020,
+    "price_toman": 153020,
+    "price_irr": 1530200
   },
   "history": [
     {
@@ -8701,11 +8701,11 @@
       "price_irr": 1532400
     },
     {
-      "timestamp": 1797338581,
+      "timestamp": 1797338838,
       "date": "2026-12-15",
-      "price": 153440,
-      "price_toman": 153440,
-      "price_irr": 1534400
+      "price": 153020,
+      "price_toman": 153020,
+      "price_irr": 1530200
     }
   ]
 }
