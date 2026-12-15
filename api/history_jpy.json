@@ -3,14 +3,14 @@
   "title": "۱۰۰ ین ژاپن",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-15 11:02:22",
+  "updated_at": "2026-12-15 11:07:13",
   "total_records": 1242,
   "latest": {
-    "timestamp": 1797319942,
+    "timestamp": 1797320233,
     "date": "2026-12-15",
-    "price": 1770,
-    "price_toman": 1770,
-    "price_irr": 17700
+    "price": 1780,
+    "price_toman": 1780,
+    "price_irr": 17800
   },
   "history": [
     {
@@ -8701,11 +8701,11 @@
       "price_irr": 17710
     },
     {
-      "timestamp": 1797319942,
+      "timestamp": 1797320233,
       "date": "2026-12-15",
-      "price": 1770,
-      "price_toman": 1770,
-      "price_irr": 17700
+      "price": 1780,
+      "price_toman": 1780,
+      "price_irr": 17800
     }
   ]
 }
