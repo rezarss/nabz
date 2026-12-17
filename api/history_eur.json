@@ -3,14 +3,14 @@
   "title": "یورو اروپا",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-17 15:42:22",
+  "updated_at": "2026-12-17 15:47:22",
   "total_records": 1244,
   "latest": {
-    "timestamp": 1797509542,
+    "timestamp": 1797509842,
     "date": "2026-12-17",
-    "price": 310400,
-    "price_toman": 310400,
-    "price_irr": 3104000
+    "price": 310300,
+    "price_toman": 310300,
+    "price_irr": 3103000
   },
   "history": [
     {
@@ -8715,11 +8715,11 @@
       "price_irr": 3076000
     },
     {
-      "timestamp": 1797509542,
+      "timestamp": 1797509842,
       "date": "2026-12-17",
-      "price": 310400,
-      "price_toman": 310400,
-      "price_irr": 3104000
+      "price": 310300,
+      "price_toman": 310300,
+      "price_irr": 3103000
     }
   ]
 }
