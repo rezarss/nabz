@@ -3,14 +3,14 @@
   "title": "دلار کانادا",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-18 07:16:28",
+  "updated_at": "2026-12-18 07:21:27",
   "total_records": 1245,
   "latest": {
-    "timestamp": 1797565588,
+    "timestamp": 1797565887,
     "date": "2026-12-18",
-    "price": 200400,
-    "price_toman": 200400,
-    "price_irr": 2004000
+    "price": 200300,
+    "price_toman": 200300,
+    "price_irr": 2003000
   },
   "history": [
     {
@@ -8722,11 +8722,11 @@
       "price_irr": 2001000
     },
     {
-      "timestamp": 1797565588,
+      "timestamp": 1797565887,
       "date": "2026-12-18",
-      "price": 200400,
-      "price_toman": 200400,
-      "price_irr": 2004000
+      "price": 200300,
+      "price_toman": 200300,
+      "price_irr": 2003000
     }
   ]
 }
