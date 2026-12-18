@@ -3,10 +3,10 @@
   "title": "ریال عمان",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-18 22:48:50",
+  "updated_at": "2026-12-18 22:52:29",
   "total_records": 1245,
   "latest": {
-    "timestamp": 1797621530,
+    "timestamp": 1797621749,
     "date": "2026-12-18",
     "price": 757100,
     "price_toman": 757100,
@@ -8722,7 +8722,7 @@
       "price_irr": 7503000
     },
     {
-      "timestamp": 1797621530,
+      "timestamp": 1797621749,
       "date": "2026-12-18",
       "price": 757100,
       "price_toman": 757100,
