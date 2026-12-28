@@ -160,17 +160,108 @@ ALL_ASSETS = {
 }
 
 
+def extract_chart_data(html_text: str):
+    """Read the JSON payload embedded in <script id="ac-chart-data"> (current alanchand layout)."""
+    match = re.search(
+        r'<script[^>]*\bid=["\']ac-chart-data["\'][^>]*>(.*?)</script>',
+        html_text,
+        re.DOTALL | re.IGNORECASE,
+    )
+    if not match:
+        return None
+    raw = match.group(1).strip()
+    if not raw:
+        return None
+    try:
+        return json.loads(raw)
+    except Exception:
+        return None
+
+
+def parse_chart_asset(cfg, chart):
+    """Convert alanchand chart payload into (live_price, history_records).
+
+    Currency pages embed {"price": [{timestamp, price}]} with prices in Rial.
+    Gold/coin/ounce pages embed [{timestamp, price}] with prices in Toman (or USD for ounce).
+    """
+    if chart is None:
+        return None, []
+
+    asset_type = cfg.get("type")
+
+    if isinstance(chart, dict):
+        points = chart.get("price") or chart.get("prices") or []
+        is_currency_rial = True
+    elif isinstance(chart, list):
+        points = chart
+        is_currency_rial = asset_type in ("currency", "pegged_usd")
+    else:
+        return None, []
+
+    clean_history = []
+    for item in points:
+        if not isinstance(item, dict):
+            continue
+        ts = item.get("timestamp")
+        p = item.get("price")
+        if not ts or p is None:
+            continue
+        try:
+            p = float(p)
+        except (TypeError, ValueError):
+            continue
+        if p <= 0:
+            continue
+
+        d_str = datetime.fromtimestamp(ts, tz=TEHRAN_TZ).strftime("%Y-%m-%d")
+
+        if asset_type == "ounce":
+            rec = {"timestamp": ts, "date": d_str, "price": round(p, 2)}
+        else:
+            value = int(round(p / 10.0)) if is_currency_rial else int(round(p))
+            rec = {
+                "timestamp": ts,
+                "date": d_str,
+                "price": value,
+                "price_toman": value,
+                "price_irr": value * 10,
+            }
+            real_price = item.get("real_price")
+            if real_price is not None:
+                try:
+                    real_val = int(round(float(real_price) / (10.0 if is_currency_rial else 1.0)))
+                    bubble = value - real_val
+                    rec["bubble"] = bubble
+                    rec["bubble_percent"] = round(bubble / value * 100.0, 4) if value else 0
+                except (TypeError, ValueError):
+                    pass
+        clean_history.append(rec)
+
+    clean_history.sort(key=lambda r: r["timestamp"])
+    live_price = clean_history[-1]["price"] if clean_history else None
+    return live_price, clean_history
+
+
 def fetch_single_asset(key, cfg):
     url = cfg.get("url")
     if not url:
         return key, None, []
 
     try:
-        resp = session.get(url, timeout=12)
+        resp = session.get(url, timeout=15)
         if resp.status_code != 200:
             return key, None, []
 
         html = resp.text
+
+        # Current alanchand layout: live price and history live in #ac-chart-data.
+        chart = extract_chart_data(html)
+        if chart is not None:
+            live_price, clean_history = parse_chart_asset(cfg, chart)
+            if live_price is not None or clean_history:
+                return key, live_price, clean_history
+
+        # Legacy fallback for the older page layout.
         soup = BeautifulSoup(html, "lxml")
         raw_history = extract_js_array(html, "fullPriceData")
         live_price = None
@@ -594,36 +685,84 @@ def main():
     all_history_map = {}
 
     # 1. USD Calculation via AED
-    resp_aed = session.get("https://alanchand.com/en/currencies-price/aed", timeout=12)
-    resp_usd = session.get("https://alanchand.com/en/exchange-rates/aed-usd", timeout=12)
-    aed_irr_hist = extract_js_array(resp_aed.text, "fullPriceData") if resp_aed.status_code == 200 else []
-    aed_usd_hist = extract_js_array(resp_usd.text, "fullPriceData") if resp_usd.status_code == 200 else []
+    resp_aed = session.get("https://alanchand.com/en/currencies-price/aed", timeout=15)
+    resp_usd = session.get("https://alanchand.com/en/exchange-rates/aed-usd", timeout=15)
+
+    aed_chart = extract_chart_data(resp_aed.text) if resp_aed.status_code == 200 else None
+    aed_usd_chart = extract_chart_data(resp_usd.text) if resp_usd.status_code == 200 else None
+
+    aed_points = []
+    if isinstance(aed_chart, dict):
+        aed_points = aed_chart.get("price") or []
+    elif isinstance(aed_chart, list):
+        aed_points = aed_chart
+
+    aed_usd_rates = {}
+    latest_aed_usd_rate = None
+    if isinstance(aed_usd_chart, list):
+        for item in aed_usd_chart:
+            if not isinstance(item, dict):
+                continue
+            ts = item.get("timestamp")
+            r = item.get("rate") or item.get("price") or item.get("dolar_rate")
+            if not ts or not r:
+                continue
+            try:
+                r = float(r)
+            except (TypeError, ValueError):
+                continue
+            if r <= 0:
+                continue
+            d = datetime.fromtimestamp(ts, tz=TEHRAN_TZ).strftime("%Y-%m-%d")
+            aed_usd_rates[d] = r
+            latest_aed_usd_rate = r
+
+    fallback_rate = latest_aed_usd_rate or 0.272257
 
     live_usd_toman = None
-    try:
-        soup_usd = BeautifulSoup(resp_usd.text, "lxml")
-        soup_aed = BeautifulSoup(resp_aed.text, "lxml")
-        usd_input = soup_usd.find("input", id="inputCalcValue") or soup_usd.find("input", id="outputCalcValue")
-        usd_rate = float(usd_input.get("data-rate")) if usd_input and usd_input.get("data-rate") else 0.2723
-        aed_input = soup_aed.find("input", attrs={"data-curr": "tmn"})
-        aed_raw = aed_input.get("data-price") or aed_input.get("value") if aed_input else None
-        if aed_raw:
-            live_usd_toman = int(round((float(str(aed_raw).replace(",", "").strip()) / 10.0) / usd_rate))
-    except Exception as e:
-        print(f"USD calc error: {e}")
+    live_aed_toman = None
+    if aed_points:
+        try:
+            live_aed_toman = float(aed_points[-1].get("price")) / 10.0
+        except Exception:
+            live_aed_toman = None
+
+    if live_aed_toman:
+        live_usd_toman = int(round(live_aed_toman / fallback_rate))
+    else:
+        # Legacy DOM fallback
+        try:
+            soup_usd = BeautifulSoup(resp_usd.text, "lxml")
+            soup_aed = BeautifulSoup(resp_aed.text, "lxml")
+            usd_input = soup_usd.find("input", id="inputCalcValue") or soup_usd.find("input", id="outputCalcValue")
+            usd_rate = float(usd_input.get("data-rate")) if usd_input and usd_input.get("data-rate") else fallback_rate
+            aed_input = soup_aed.find("input", attrs={"data-curr": "tmn"})
+            aed_raw = aed_input.get("data-price") or aed_input.get("value") if aed_input else None
+            if aed_raw:
+                live_usd_toman = int(round((float(str(aed_raw).replace(",", "").strip()) / 10.0) / usd_rate))
+        except Exception as e:
+            print(f"USD calc error: {e}")
 
     usd_bootstrap_history = []
-    if aed_irr_hist and aed_usd_hist:
-        usd_rates = {
-            datetime.fromtimestamp(x["timestamp"], tz=TEHRAN_TZ).strftime("%Y-%m-%d"): x.get("price") or x.get("dolar_rate", 0.272257)
-            for x in aed_usd_hist
-        }
-        for item in aed_irr_hist:
-            d = datetime.fromtimestamp(item["timestamp"], tz=TEHRAN_TZ).strftime("%Y-%m-%d")
-            r = usd_rates.get(d, 0.272257)
-            if r > 0:
-                p_toman = int(round((item.get("price", 0) / 10.0) / r))
-                usd_bootstrap_history.append({"timestamp": item["timestamp"], "date": d, "price": p_toman, "price_toman": p_toman, "price_irr": p_toman * 10})
+    for item in aed_points:
+        try:
+            ts = item.get("timestamp")
+            p_rial = float(item.get("price"))
+            if not ts or p_rial <= 0:
+                continue
+        except Exception:
+            continue
+        d = datetime.fromtimestamp(ts, tz=TEHRAN_TZ).strftime("%Y-%m-%d")
+        r = aed_usd_rates.get(d, fallback_rate)
+        if r > 0:
+            p_toman = int(round((p_rial / 10.0) / r))
+            usd_bootstrap_history.append({
+                "timestamp": ts,
+                "date": d,
+                "price": p_toman,
+                "price_toman": p_toman,
+                "price_irr": p_toman * 10,
+            })
 
     market_data["usd"] = live_usd_toman
     all_history_map["usd"] = update_asset_history("usd", live_usd_toman, history_items=usd_bootstrap_history)
