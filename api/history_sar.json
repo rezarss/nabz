@@ -3,10 +3,10 @@
   "title": "ریال عربستان",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2027-01-02 14:37:17",
+  "updated_at": "2027-01-02 14:42:19",
   "total_records": 1254,
   "latest": {
-    "timestamp": 1798888037,
+    "timestamp": 1798888339,
     "date": "2027-01-02",
     "price": 78900,
     "price_toman": 78900,
@@ -8785,7 +8785,7 @@
       "price_irr": 789000
     },
     {
-      "timestamp": 1798888037,
+      "timestamp": 1798888339,
       "date": "2027-01-02",
       "price": 78900,
       "price_toman": 78900,
